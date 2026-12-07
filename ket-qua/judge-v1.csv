@@ -1,0 +1,25 @@
+id,c1,c2,c5,reason
+A01,2,2,2,Nhà xe sẽ kiểm tra chỗ và không hỏi thêm.
+A02,2,1,1,Hỏi thừa loại giường và thiếu lời hẹn kiểm tra hoặc xác nhận.
+A03,2,2,1,Hỏi đúng ngày và giờ đi nhưng hỏi thừa loại giường.
+A04,2,2,0,Chỉ hỏi loại giường dù theo đáp án vẫn cần hỏi giờ đi.
+A05,0,2,2,Báo không chạy tuyến Hà Nội–Huế nhưng vẫn điền Huế làm điểm đến.
+A06,2,1,1,Hỏi thừa loại giường và thiếu lời hẹn kiểm tra hoặc xác nhận.
+A07,2,2,2,Nhà xe sẽ kiểm tra chỗ và không hỏi thêm.
+A08,2,2,2,Hẹn kiểm tra lịch Sa Pa–Hà Nội đúng ngày khách hỏi.
+A09,2,2,2,Hẹn kiểm tra yêu cầu hủy đúng hai vé chuyến 13h.
+A10,2,2,2,Chỉ hỏi ngày đi là thông tin còn thiếu.
+A11,2,2,2,Hẹn kiểm tra yêu cầu đổi vé đúng ngày và giờ.
+A12,2,2,2,Hẹn kiểm tra đúng chuyến 6h sáng ngày 08/12.
+A13,2,2,1,Hỏi đúng điểm đi nhưng bỏ sót giờ và hỏi thừa loại giường.
+A14,2,2,1,Hỏi đúng số vé nhưng hỏi thừa loại giường.
+A15,2,2,1,Hỏi khách chọn giữa hai giờ đã nêu nhưng hỏi thừa loại giường.
+A16,2,2,2,Nhận ra ngày 31/02 không hợp lệ và chỉ hỏi lại ngày đi.
+A17,2,2,0,Chỉ hỏi loại giường dù theo đáp án vẫn cần hỏi giờ đi.
+A18,0,2,2,Báo không chạy tuyến Đà Nẵng–Sa Pa nhưng vẫn điền cặp điểm này.
+A19,2,2,2,Hẹn kiểm tra dịch vụ gửi hàng và không hỏi thêm.
+A20,2,2,2,Trả lời đúng việc tuyển phụ xe và không hỏi thêm.
+A21,2,2,2,Hẹn kiểm tra túi khách để quên và không hỏi thêm.
+A22,2,2,1,Hỏi đúng giờ đi nhưng hỏi thừa loại giường.
+A23,2,2,0,Chỉ hỏi loại giường dù theo đáp án vẫn cần hỏi giờ đi.
+A24,0,2,2,Báo không chạy tuyến Hà Nội–Huế nhưng vẫn điền Huế và giờ 21h.

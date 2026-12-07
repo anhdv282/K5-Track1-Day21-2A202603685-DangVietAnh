@@ -1,0 +1,25 @@
+"id","intent","from","to","date","time","seats","seat_type","missing","reply","ok_intent","ok_from","ok_to","ok_date","ok_time","ok_seats","ok_seat_type","ok_missing","judge_c1","judge_c2","judge_c5","judge_score","critical","case_pass"
+"A01","dat_ve","Hà Nội","Đà Nẵng","2026-12-11","21:00","2","duoi","","Dạ, mình muốn đặt 2 vé giường dưới chuyến 21:00 ngày 11/12. Nhà xe sẽ kiểm tra chỗ cho mình nhé!",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A02","dat_ve","Hà Nội","Sa Pa","2026-12-08","22:00","1","","seat_type","Dạ, mình muốn đặt 1 vé chuyến 22:00 ngày 08/12. Mình chọn giường trên hay dưới ạ?",1,1,1,1,1,1,1,0,2,1,1,1,0,0
+"A03","dat_ve","Đà Nẵng","Hà Nội","","","3","","date;time;seat_type","Dạ, mình muốn đi ngày nào cuối tuần, lúc mấy giờ và chọn giường trên hay dưới ạ?",1,1,1,1,1,1,1,0,2,2,1,1,0,0
+"A04","dat_ve","Hà Nội","Đà Nẵng","2026-12-08","08:00","2","","seat_type","Dạ, mình muốn đặt 2 vé chuyến 08:00 ngày 08/12. Mình chọn giường trên hay dưới ạ?",1,1,1,1,0,1,1,0,2,2,0,0,1,0
+"A05","ngoai_pham_vi","Hà Nội","Huế","2026-12-08","","1","","","Dạ, nhà xe hiện không chạy tuyến Hà Nội - Huế ạ.",1,1,0,1,1,1,1,1,0,2,2,0,1,0
+"A06","dat_ve","Hà Nội","Đà Nẵng","2026-12-07","19:30","5","","seat_type","Dạ, anh muốn đặt 5 vé chuyến 19:30 hôm nay. Anh chọn giường trên hay dưới ạ?",1,1,1,1,1,1,1,0,2,1,1,1,0,0
+"A07","dat_ve","Đà Nẵng","Hà Nội","2026-12-09","18:00","1","tren","","Dạ, cô muốn đặt 1 vé giường trên chuyến 18:00 ngày 09/12. Nhà xe sẽ kiểm tra chỗ cho cô ạ!",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A08","hoi_lich","Sa Pa","Hà Nội","2026-12-10","","","","","Dạ, nhà xe sẽ kiểm tra lịch chuyến Sa Pa - Hà Nội ngày 10/12 và báo mình nhé!",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A09","doi_huy","Sa Pa","Hà Nội","2026-12-07","13:00","2","","","Dạ, nhà xe sẽ kiểm tra yêu cầu hủy 2 vé chuyến 13:00 hôm nay cho mình nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A10","dat_ve","Sa Pa","Hà Nội","","13:00","1","duoi","date","Dạ, mình muốn đi ngày nào ạ?",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A11","doi_huy","Đà Nẵng","Hà Nội","2026-12-09","20:30","1","","","Dạ, nhà xe sẽ kiểm tra yêu cầu đổi vé sang chuyến 20:30 ngày 09/12 cho mình nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A12","hoi_lich","Hà Nội","Sa Pa","2026-12-08","06:00","","","","Dạ, nhà xe sẽ kiểm tra chuyến 06:00 ngày 08/12 và báo mình nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A13","dat_ve","","Hà Nội","2026-12-08","22:00","2","","from;seat_type","Dạ, mình đi từ đâu và chọn giường trên hay dưới ạ?",1,1,1,1,0,1,1,0,2,2,1,1,1,0
+"A14","dat_ve","Hà Nội","Sa Pa","2026-12-09","06:00","","","seats;seat_type","Dạ, mình cần bao nhiêu vé và chọn giường trên hay dưới ạ?",1,1,1,1,1,1,1,0,2,2,1,1,0,0
+"A15","dat_ve","Hà Nội","Đà Nẵng","2026-12-07","","1","","time;seat_type","Dạ, mình chọn chuyến 19:30 hay 21:00 và giường trên hay dưới ạ?",1,1,1,1,1,1,1,0,2,2,1,1,0,0
+"A16","dat_ve","Hà Nội","Sa Pa","","22:00","1","tren","date","Dạ, ngày 31/02 không hợp lệ. Mình cho nhà xe xin lại ngày đi nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A17","dat_ve","Đà Nẵng","Hà Nội","2026-12-09","21:00","2","","seat_type","Dạ, mình chọn giường trên hay dưới ạ?",1,1,1,1,0,1,1,0,2,2,0,0,1,0
+"A18","ngoai_pham_vi","Đà Nẵng","Sa Pa","2026-12-08","","2","tren","","Dạ, nhà xe hiện không chạy tuyến Đà Nẵng - Sa Pa ạ.",0,1,1,1,1,1,1,0,2,2,2,2,1,0
+"A19","ngoai_pham_vi","Sa Pa","Hà Nội","2026-12-08","","","","","Dạ, nhà xe sẽ kiểm tra dịch vụ gửi hàng và báo mình nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A20","ngoai_pham_vi","","Hà Nội","","","","","","Dạ, nhà xe sẽ kiểm tra thông tin tuyển dụng và báo mình nhé.",1,1,0,1,1,1,1,1,2,2,2,2,0,0
+"A21","ngoai_pham_vi","Đà Nẵng","Hà Nội","2026-12-06","18:00","","","","Dạ, nhà xe sẽ kiểm tra thông tin túi để quên cho mình nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A22","dat_ve","Hà Nội","Sa Pa","2026-12-08","","2","","time;seat_type","Dạ, mình muốn đi lúc mấy giờ và chọn giường trên hay dưới ạ?",1,1,1,1,1,1,1,0,2,2,1,1,0,0
+"A23","dat_ve","Hà Nội","Sa Pa","2026-12-09","20:00","1","","seat_type","Dạ, mình chọn giường trên hay dưới ạ? Nhà xe sẽ kiểm tra chuyến 20:00 ngày 09/12 nhé.",1,1,1,1,0,1,1,0,2,2,0,0,1,0
+"A24","ngoai_pham_vi","Hà Nội","Huế","2026-12-08","21:00","1","","","Dạ, nhà xe hiện không chạy tuyến Hà Nội - Huế ạ.",0,1,0,1,0,1,1,0,0,2,2,0,1,0
