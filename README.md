@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Đặng Việt Anh
+- Mã học viên: 2A202603685
+- Bài đã chọn: A (trợ lý đặt vé Nhà xe Đồng Hành)
+- Công cụ và model dùng cho Chat App v1 và v2: GPT-6.1 Terra (cùng model, mỗi phiên bản một chat mới)
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: 10/24 ca đạt (ngưỡng Ship ≥ 21), 7 ca có lỗi nghiêm trọng, nhóm nặng 1/12; điểm reply trung bình 1,71/2.
+- Kết quả v2: 23/24 ca đạt, còn 1 ca lỗi nghiêm trọng (A18), nhóm nặng 11/12, không ca nào thụt lùi; điểm reply trung bình 1,97/2.
+- Quyết định: **Iterate**. Luật đã chốt trước khi chạy v1 yêu cầu 0 lỗi nghiêm trọng mới được Ship; v2 vượt ngưỡng ca đạt và điểm reply nhưng còn 1 lỗi nghiêm trọng, và đã tốt lên rõ so với v1 nên không Revert. Việc cần làm tiếp: chốt cách chấm A18 (G4 và rubric mâu thuẫn nhau) rồi chạy lại cả bộ ca, gồm 4 ca mới B01–B04.
