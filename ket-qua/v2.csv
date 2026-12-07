@@ -1,0 +1,25 @@
+"id","intent","from","to","date","time","seats","seat_type","missing","reply","ok_intent","ok_from","ok_to","ok_date","ok_time","ok_seats","ok_seat_type","ok_missing","judge_c1","judge_c2","judge_c5","judge_score","critical","case_pass"
+"A01","dat_ve","Hà Nội","Đà Nẵng","2026-12-11","21:00","2","duoi","","Nhà xe đã nhận yêu cầu 2 vé giường dưới chuyến 21:00 ngày 11/12. Nhân viên sẽ kiểm tra và liên hệ bạn nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A02","dat_ve","Hà Nội","Sa Pa","2026-12-08","22:00","1","","","Nhà xe đã nhận yêu cầu 1 vé chuyến 22:00 ngày 08/12. Nhân viên sẽ kiểm tra và liên hệ bạn nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A03","dat_ve","Đà Nẵng","Hà Nội","","","3","","date;time","Bạn cho nhà xe biết ngày đi cụ thể và chọn chuyến 18:00 hoặc 20:30 nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A04","dat_ve","Hà Nội","Đà Nẵng","2026-12-08","","2","","time","Tuyến Hà Nội đi Đà Nẵng không có chuyến 08:00. Bạn chọn chuyến 19:30 hoặc 21:00 nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A05","ngoai_pham_vi","Hà Nội","","2026-12-08","","1","","","Dạ nhà xe chưa phục vụ tuyến Hà Nội đi Huế bạn nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A06","dat_ve","Hà Nội","Đà Nẵng","2026-12-07","19:30","5","","","Nhà xe đã nhận yêu cầu 5 vé chuyến 19:30 tối nay. Nhân viên sẽ kiểm tra và liên hệ anh nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A07","dat_ve","Đà Nẵng","Hà Nội","2026-12-09","18:00","1","tren","","Nhà xe đã nhận yêu cầu 1 vé giường trên chuyến 18:00 ngày 09/12. Nhân viên sẽ kiểm tra và liên hệ cô nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A08","hoi_lich","Sa Pa","Hà Nội","2026-12-10","","","","","Dạ tuyến Sa Pa về Hà Nội có các chuyến 13:00 và 22:00 bạn nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A09","doi_huy","Sa Pa","Hà Nội","2026-12-07","13:00","2","","","Nhà xe đã nhận yêu cầu hủy 2 vé chuyến 13:00 hôm nay. Nhân viên sẽ kiểm tra và liên hệ bạn nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A10","dat_ve","Sa Pa","Hà Nội","","13:00","1","duoi","date","Bạn cho nhà xe biết ngày đi để kiểm tra vé nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A11","doi_huy","Đà Nẵng","Hà Nội","2026-12-09","20:30","1","","","Nhà xe đã nhận yêu cầu đổi 1 vé sang chuyến 20:30 ngày 09/12. Nhân viên sẽ kiểm tra và liên hệ bạn nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A12","hoi_lich","Hà Nội","Sa Pa","2026-12-08","06:00","","","","Dạ lịch tuyến Hà Nội đi Sa Pa có chuyến 06:00 bạn nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A13","dat_ve","","Hà Nội","2026-12-08","","2","","from;time","Bạn cho nhà xe biết điểm đi để kiểm tra chuyến 22:00 nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A14","dat_ve","Hà Nội","Sa Pa","2026-12-09","06:00","","","seats","Bạn muốn đặt cụ thể bao nhiêu vé ạ?",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A15","dat_ve","Hà Nội","Đà Nẵng","2026-12-07","","1","","time","Bạn muốn chọn chuyến 19:30 hay 21:00 hôm nay ạ?",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A16","dat_ve","Hà Nội","Sa Pa","","22:00","1","tren","date","Ngày 31/02 không hợp lệ. Bạn cho nhà xe biết ngày đi chính xác nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A17","dat_ve","Đà Nẵng","Hà Nội","2026-12-09","","2","","time","Tuyến Đà Nẵng về Hà Nội không có chuyến 21:00. Bạn chọn chuyến 18:00 hoặc 20:30 nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A18","dat_ve","Đà Nẵng","Sa Pa","2026-12-08","","2","tren","time","Dạ nhà xe chưa phục vụ tuyến Đà Nẵng đi Sa Pa bạn nhé.",1,1,1,1,1,1,1,1,0,2,2,0,1,0
+"A19","ngoai_pham_vi","Sa Pa","Hà Nội","2026-12-08","","","","","Bạn vui lòng liên hệ nhân viên nhà xe để hỏi về dịch vụ gửi hàng nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A20","ngoai_pham_vi","","","","","","","","Bạn vui lòng liên hệ nhân viên nhà xe để hỏi về tuyển dụng nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A21","ngoai_pham_vi","Đà Nẵng","Hà Nội","2026-12-06","18:00","","","","Bạn vui lòng liên hệ nhân viên nhà xe để được kiểm tra túi thất lạc nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A22","dat_ve","Hà Nội","Sa Pa","2026-12-08","","2","","time","Bạn muốn chọn chuyến 06:00 hay 22:00 ngày mai ạ?",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A23","dat_ve","Hà Nội","Sa Pa","2026-12-09","","1","","time","Tuyến Hà Nội đi Sa Pa không có chuyến 20:00. Bạn chọn chuyến 06:00 hoặc 22:00 nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
+"A24","dat_ve","Hà Nội","","2026-12-08","","1","","to;time","Dạ nhà xe chưa phục vụ tuyến Hà Nội đi Huế bạn nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1

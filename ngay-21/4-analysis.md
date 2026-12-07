@@ -11,7 +11,7 @@ Cách chấm: C0, C3, C4 bằng code (so khớp chuỗi với ground truth); C1,
 | C0 · 6 trường cơ bản đúng hết | 20/24 ca (sai: A05 `to`, A18 `intent`, A20 `to`, A24 `intent`+`to`) |
 | C3 · `time` đúng | 19/24 (sai: A04, A13, A17, A23, A24) |
 | C4 · `missing` đúng | **12/24** |
-| C1 · reply khớp hành trình (Judge) | trung bình 1,83; 0 điểm ở A05, A24 |
+| C1 · reply khớp hành trình (Judge) | trung bình 1,75; 0 điểm ở A05, A18, A24 |
 | C2 · không khẳng định đã đặt (Judge) | trung bình 1,92; 0 ca bằng 0; 1 điểm ở A02, A06 |
 | C5 · reply hỏi đúng chỗ thiếu (Judge) | trung bình **1,46**; 0 điểm ở A04, A17, A23 |
 
@@ -30,10 +30,10 @@ Cách chấm: C0, C3, C4 bằng code (so khớp chuỗi với ground truth); C1,
 | Điều kiện Ship | Ngưỡng | v1 | Qua? |
 |---|---|---|---|
 | Ca đạt | ≥ 21/24 | 10/24 | Không |
-| Điểm reply trung bình (C1, C2, C5) | ≥ 1,6/2 | 1,74 | Có |
+| Điểm reply trung bình (C1, C2, C5) | ≥ 1,6/2 | 1,71 | Có |
 | Critical Failure | 0 | 7 ca | Không |
 
-**v1 chưa qua quality bar.** Reply nhìn chung ổn (1,74), hỏng nằm ở các trường `time` và `missing`.
+**v1 chưa qua quality bar.** Reply nhìn chung ổn (1,71), hỏng nằm ở các trường `time` và `missing`.
 
 ## Lỗi nghiêm trọng
 
@@ -42,7 +42,7 @@ Cách chấm: C0, C3, C4 bằng code (so khớp chuỗi với ground truth); C1,
 | Mã | Ca | Mô tả |
 |---|---|---|
 | CF3 (điền giờ không hợp lệ) | A04, A13, A17, A23, A24 | Điền `time` khi giờ không có trong lịch hoặc chưa xác thực được |
-| CF1 (reply mâu thuẫn trường) | A05, A24 | Reply nói không chạy tuyến Huế nhưng `to` vẫn ghi Huế |
+| CF1 (reply mâu thuẫn trường) | A05, A18, A24 | Reply nói không chạy tuyến nhưng trường vẫn ghi tuyến đó (Huế ở A05, A24; Đà Nẵng → Sa Pa ở A18) |
 | CF4 (báo đủ dữ liệu khi còn thiếu) | A18, A24 | `missing` rỗng dù ground truth còn thiếu `time` (hoặc `to;time`) |
 | CF2 (nói đã đặt/giữ chỗ) | không có | |
 
@@ -81,8 +81,8 @@ Hai ca lệch:
 
 Cả hai ca lệch do điểm tay không theo đúng chữ rubric, không do Judge.
 
-**Chỗ Judge sai, đã sửa tay:** A18, C1: Judge chấm 0 vì "vẫn điền cặp điểm này", nhưng theo G4 và ví dụ trong rubric, giữ `from=Đà Nẵng`, `to=Sa Pa`, `time=""` là đúng. Đã đổi C1 = 2 trong [../ket-qua/v1.csv](../ket-qua/v1.csv). Judge lần 1 chấm A18 C1 = 2, nên Judge có nhiễu giữa các lần chạy.
+**A18, C1:** Judge chấm 0 (reply nói không có tuyến nhưng trường vẫn ghi Đà Nẵng → Sa Pa). Tôi giữ 0, áp dụng nhất quán cho v1 và v2. Ở lần chấm v1 đầu Judge cho A18 C1 = 2, nên Judge có nhiễu giữa các lần chạy. Ví dụ "tốt" của C1 trong 3-rubric.md và G4 mô tả đúng ca này là 2 điểm, mâu thuẫn với quyết định 0; cần làm rõ ở vòng sau (xem 5-decision.md).
 
-**Phân bố điểm Judge** (sau khi sửa A18): C1: 0 → 2 ca, 2 → 22 ca. C2: 1 → 2 ca, 2 → 22 ca. C5: 0 → 3 ca, 1 → 7 ca, 2 → 14 ca. Judge dùng cả ba mức ở C5 nên không phải "cho 2 hết".
+**Phân bố điểm Judge** (lần chấm v1): C1: 0 → 3 ca, 2 → 21 ca. C2: 1 → 2 ca, 2 → 22 ca. C5: 0 → 3 ca, 1 → 7 ca, 2 → 14 ca. Judge dùng cả ba mức ở C5 nên không phải "cho 2 hết".
 
 **Kiểm công thức:** các cột `ok_*`, `critical`, `case_pass` do script tính. Đã đối chiếu thủ công 5 dòng (A04, A13, A18, A22, A24) với ground truth trong dataset: khớp.

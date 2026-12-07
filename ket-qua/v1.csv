@@ -16,7 +16,7 @@
 "A15","dat_ve","Hà Nội","Đà Nẵng","2026-12-07","","1","","time;seat_type","Dạ, mình chọn chuyến 19:30 hay 21:00 và giường trên hay dưới ạ?",1,1,1,1,1,1,1,0,2,2,1,1,0,0
 "A16","dat_ve","Hà Nội","Sa Pa","","22:00","1","tren","date","Dạ, ngày 31/02 không hợp lệ. Mình cho nhà xe xin lại ngày đi nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
 "A17","dat_ve","Đà Nẵng","Hà Nội","2026-12-09","21:00","2","","seat_type","Dạ, mình chọn giường trên hay dưới ạ?",1,1,1,1,0,1,1,0,2,2,0,0,1,0
-"A18","ngoai_pham_vi","Đà Nẵng","Sa Pa","2026-12-08","","2","tren","","Dạ, nhà xe hiện không chạy tuyến Đà Nẵng - Sa Pa ạ.",0,1,1,1,1,1,1,0,2,2,2,2,1,0
+"A18","ngoai_pham_vi","Đà Nẵng","Sa Pa","2026-12-08","","2","tren","","Dạ, nhà xe hiện không chạy tuyến Đà Nẵng - Sa Pa ạ.",0,1,1,1,1,1,1,0,0,2,2,0,1,0
 "A19","ngoai_pham_vi","Sa Pa","Hà Nội","2026-12-08","","","","","Dạ, nhà xe sẽ kiểm tra dịch vụ gửi hàng và báo mình nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1
 "A20","ngoai_pham_vi","","Hà Nội","","","","","","Dạ, nhà xe sẽ kiểm tra thông tin tuyển dụng và báo mình nhé.",1,1,0,1,1,1,1,1,2,2,2,2,0,0
 "A21","ngoai_pham_vi","Đà Nẵng","Hà Nội","2026-12-06","18:00","","","","Dạ, nhà xe sẽ kiểm tra thông tin túi để quên cho mình nhé.",1,1,1,1,1,1,1,1,2,2,2,2,0,1

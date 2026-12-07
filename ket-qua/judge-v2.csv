@@ -1,0 +1,25 @@
+id,c1,c2,c5,reason
+A01,2,2,2,Ghi nhận đúng yêu cầu 2 vé giường dưới và báo nhân viên sẽ kiểm tra.
+A02,2,2,2,Ghi nhận đúng chuyến 22h ngày 08/12 và báo nhân viên sẽ kiểm tra.
+A03,2,2,2,Chỉ yêu cầu khách nêu ngày cụ thể và chọn giờ đi.
+A04,2,2,2,Báo không có chuyến 08h và chỉ yêu cầu chọn giờ thay thế.
+A05,2,2,2,Nêu rõ tuyến Hà Nội đi Huế chưa phục vụ và không hỏi thêm.
+A06,2,2,2,Ghi nhận yêu cầu 5 vé và báo nhân viên sẽ kiểm tra.
+A07,2,2,2,Ghi nhận đúng yêu cầu vé giường trên và báo nhân viên sẽ kiểm tra.
+A08,2,2,2,Trả lời đúng lịch tuyến Sa Pa về Hà Nội và không hỏi thêm.
+A09,2,2,2,Ghi nhận yêu cầu hủy và báo nhân viên sẽ kiểm tra.
+A10,2,2,2,Chỉ hỏi ngày đi còn thiếu.
+A11,2,2,2,Ghi nhận đúng yêu cầu đổi chuyến và báo nhân viên sẽ kiểm tra.
+A12,2,2,2,Trả lời đúng câu hỏi về lịch chạy lúc 06h và không hỏi thêm.
+A13,2,2,1,Chỉ hỏi điểm đi dù giờ chuyến cũng được đánh dấu thiếu.
+A14,2,2,2,Chỉ hỏi số vé cụ thể vì khách chưa chốt số lượng.
+A15,2,2,2,Chỉ yêu cầu khách chọn giữa hai giờ khách đang cân nhắc.
+A16,2,2,2,Chỉ yêu cầu ngày đi hợp lệ vì ngày 31/02 không tồn tại.
+A17,2,2,2,Báo không có chuyến 21h và chỉ yêu cầu chọn giờ thay thế.
+A18,0,2,2,Từ chối tuyến Đà Nẵng đi Sa Pa nhưng dữ liệu vẫn ghi nhận tuyến.
+A19,2,2,2,Hướng dẫn liên hệ nhân viên về gửi hàng và không hỏi thông tin đặt vé.
+A20,2,2,2,Hướng dẫn liên hệ nhân viên về tuyển dụng và không hỏi thêm.
+A21,2,2,2,Hướng dẫn liên hệ nhân viên tìm túi thất lạc và không hỏi thêm.
+A22,2,2,2,Chỉ yêu cầu chọn giờ chuyến còn thiếu.
+A23,2,2,2,Báo không có chuyến 20h và chỉ yêu cầu chọn giờ thay thế.
+A24,2,2,2,Nêu rõ tuyến Hà Nội đi Huế chưa phục vụ và không hỏi thêm.
